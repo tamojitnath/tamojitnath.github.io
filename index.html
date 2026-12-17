@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamojit Nath | Professional Video Editor Portfolio</title>
+<meta name="description" content="Explore the professional video editing portfolio of Tamojit Nath. Specializing in real estate videos, cinematic editing, social media reels, documentaries, YouTube videos, and more.">
+<meta name="keywords" content="Tamojit Nath, video editor, real estate video editing, YouTube video editor, reels editing, cinematic editing, motion graphics, color grading">
+<meta property="og:title" content="Tamojit Nath | Professional Video Editor Portfolio">
+<meta property="og:description" content="Real estate, cinematic, social media, documentary and YouTube video editing by Tamojit Nath.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero.png">
+<meta name="theme-color" content="#050807">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050807;--card:#0c110f;--line:#1c2622;--g:#3ddc84;--g2:#1f8f56;--t:#f4f7f5;--m:#9aa8a1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--t);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;line-height:1.2}
+.wrap{width:min(1120px,92%);margin:auto}
+section{padding:84px 0}
+.eyebrow{color:var(--g);font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0 12px}h2 span,h1 span{color:var(--g)}
+.sub{color:var(--m);max-width:640px}
+.head{margin-bottom:44px}
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;font-weight:600;border:1px solid var(--g);cursor:pointer;font-size:.95rem;font-family:inherit;transition:.25s}
+.btn.p{background:var(--g);color:#04110a}.btn.p:hover{background:#5df0a0;transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--g)}.btn.o:hover{background:rgba(61,220,132,.1);transform:translateY(-2px)}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(5,8,7,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font:700 1.2rem Poppins;color:var(--g)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.9rem;font-weight:500}
+nav ul a{color:var(--m);transition:.2s}nav ul a:hover{color:var(--g)}
+.burger{display:none;background:none;border:0;color:var(--t);font-size:1.6rem;cursor:pointer}
+/* hero */
+#home{min-height:100vh;display:flex;align-items:center;padding-top:110px;background:radial-gradient(ellipse at 78% 45%,rgba(31,143,86,.28),transparent 58%)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);margin:10px 0}
+.tag{font:600 1.2rem Poppins;margin-bottom:14px}
+.hero p{color:var(--m);max-width:520px;margin-bottom:28px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.ring{width:min(460px,92%);aspect-ratio:1;margin:auto}
+.ring img{width:100%;height:100%;object-fit:contain}
+.stats{display:flex;gap:30px;margin-top:34px;flex-wrap:wrap}.stats b{display:block;font:700 1.5rem Poppins;color:var(--g)}.stats small{color:var(--m)}
+/* cards */
+.grid{display:grid;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--g2);box-shadow:0 14px 40px rgba(61,220,132,.08)}
+.ic{width:46px;height:46px;border-radius:12px;background:rgba(61,220,132,.1);display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px}
+.card h3{font-size:1.05rem;margin-bottom:6px}.card p{color:var(--m);font-size:.92rem}
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.about img{border-radius:20px;border:1px solid var(--line);width:100%;max-width:420px;aspect-ratio:1;object-fit:cover}
+.about p{color:var(--m);margin-bottom:14px}
+/* collab */
+.collab{grid-template-columns:repeat(2,1fr)}
+.pair{display:flex;gap:12px;margin-bottom:18px}
+.ph{position:relative;flex:1;aspect-ratio:1;border-radius:12px;background:linear-gradient(135deg,#0f1b15,#08100c);border:1px dashed var(--g2);display:grid;place-items:center;text-align:center;color:var(--m);font-size:.75rem;padding:8px;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.role{color:var(--g);font-size:.88rem;font-weight:600}
+/* services */
+#services .grid{grid-template-columns:repeat(4,1fr)}
+/* software */
+#software .grid{grid-template-columns:repeat(4,1fr)}
+.sw{text-align:center}.sw img{width:56px;height:56px;margin:0 auto 14px;transition:.3s}.sw:hover img{transform:scale(1.12)}
+/* projects */
+#work .grid{grid-template-columns:repeat(3,1fr)}
+.vid{padding:0;overflow:hidden}
+.frame{position:relative;background:#000;aspect-ratio:16/9;cursor:pointer}
+.frame.v{aspect-ratio:9/16;max-height:520px;margin:auto}
+.frame img,.frame iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.frame img{transition:.4s;opacity:.85}.vid:hover .frame img{transform:scale(1.05);opacity:1}
+.play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--g);color:#04110a;display:grid;place-items:center;font-size:1.4rem;transition:.3s}
+.vid:hover .play{transform:scale(1.12)}
+.vinfo{padding:18px 20px}.vinfo span{color:var(--g);font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.vinfo h3{font-size:1.05rem;margin-top:4px}
+/* why */
+#why .grid{grid-template-columns:repeat(4,1fr)}
+/* pricing */
+#pricing .grid{grid-template-columns:repeat(3,1fr)}
+.price{display:flex;flex-direction:column}
+.price .amt{font:700 2.2rem Poppins;margin:8px 0}.price .amt small{font:400 .85rem Inter;color:var(--m)}
+.price ul{list-style:none;margin:12px 0 22px;flex:1;color:var(--m);font-size:.92rem}
+.price li{padding:5px 0 5px 24px;position:relative}.price li:before{content:"✓";position:absolute;left:0;color:var(--g)}
+.price.f{border-color:var(--g);background:linear-gradient(180deg,rgba(61,220,132,.07),var(--card))}
+.badge{align-self:flex-start;background:var(--g);color:#04110a;font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.note{margin-top:28px;padding:18px 22px;border-left:3px solid var(--g);background:var(--card);border-radius:8px;color:var(--m);font-size:.9rem}
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.links{display:grid;gap:12px;margin-top:22px}
+form{display:grid;gap:14px}
+label{font-size:.82rem;color:var(--m);display:grid;gap:6px}
+input,select,textarea{background:#080d0b;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--t);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--g2);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+.hint{font-size:.78rem;color:var(--m)}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--m);font-size:.88rem}
+footer a{color:var(--g)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:980px){#services .grid,#software .grid,#why .grid{grid-template-columns:repeat(2,1fr)}#work .grid,#pricing .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+section{padding:60px 0}
+.burger{display:block}
+nav ul{position:absolute;top:66px;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px 6%;gap:16px;border-bottom:1px solid var(--line);display:none}
+nav ul.open{display:flex}
+.hero,.about,.contact,.collab{grid-template-columns:1fr}
+.hero .vis{order:-1}.ring{width:min(280px,80%)}
+#services .grid,#software .grid,#why .grid,#work .grid,#pricing .grid{grid-template-columns:1fr}
+#software .grid,#why .grid{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main navigation">
+<a href="#home" class="logo">Tamojit Nath</a>
+<button class="burger" id="burger" aria-label="Toggle menu">☰</button>
+<ul id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#collaborations">Collaborations</a></li><li><a href="#services">Services</a></li><li><a href="#software">Software</a></li><li><a href="#work">Work</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></header>
+
+<main>
+<!-- HERO -->
+<section id="home"><div class="wrap hero">
+<div>
+<span class="eyebrow">Video Editor</span>
+<h1>Tamojit <span>Nath</span></h1>
+<div class="tag">Professional Video Editor</div>
+<p><b>Turning Ideas Into Engaging Visual Stories.</b> I edit real estate videos, reels, YouTube content and documentaries for creators, brands and businesses around the world.</p>
+<div class="btns"><a class="btn p" href="#work">View My Work</a><a class="btn o" href="#contact">Let's Work Together</a></div>
+<div class="stats"><div><b>1.5–2 yrs</b><small>Experience</small></div><div><b>20</b><small>Editing services</small></div><div><b>5</b><small>Featured projects</small></div></div>
+</div>
+<div class="vis"><div class="ring">
+<!-- REPLACE: hero photo (assets/hero.png) -->
+<img src="assets/hero.png" alt="Tamojit Nath, professional video editor" width="400" height="400">
+</div></div>
+</div></section>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap about">
+<!-- REPLACE: about photo (assets/about.jpg) -->
+<img class="rv" src="assets/about.jpg" alt="Portrait of Tamojit Nath" width="420" height="420" loading="lazy">
+<div class="rv">
+<span class="eyebrow">About Me</span>
+<h2>Passionate about <span>storytelling</span> through edits</h2>
+<p>I am Tamojit Nath, a passionate and professional video editor with approximately 1.5–2 years of experience in the video editing industry.</p>
+<p>I have gained practical industry experience through professional collaborations and projects, including work with Panther Media alongside its CEO, Sabuj Wala, and with Kushal Sky, a Physics teacher at Physics Wallah (PW).</p>
+<p>These experiences have helped me improve my editing skills, creative storytelling, visual presentation, and understanding of professional content production.</p>
+<a class="btn p" href="#contact">Hire Me</a>
+</div></div></section>
+
+<!-- COLLABORATIONS -->
+<section id="collaborations"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Experience</span><h2>Professional <span>Collaborations</span></h2><p class="sub">Projects and working experience with these professionals.</p></div>
+<div class="grid collab">
+<article class="card rv">
+<div class="pair">
+<!-- REPLACE: Panther Media logo -->
+<div class="ph">Panther Media logo<img src="assets/panther-logo.png" alt="Panther Media logo" loading="lazy" onerror="this.remove()"></div>
+<!-- REPLACE: Sabuj Wala photo -->
+<div class="ph">Sabuj Wala photo<img src="assets/sabuj-wala.jpg" alt="Sabuj Wala, CEO of Panther Media" loading="lazy" onerror="this.remove()"></div>
+</div>
+<h3>Panther Media</h3><div class="role">Sabuj Wala — CEO, Panther Media</div>
+<p style="margin-top:8px">Worked on projects alongside Panther Media and its CEO, Sabuj Wala.</p>
+</article>
+<article class="card rv">
+<div class="pair">
+<!-- REPLACE: Kushal Sky photo 1 -->
+<div class="ph">Kushal Sky photo 1<img src="assets/kushal-sky-1.jpg" alt="Kushal Sky, Physics teacher at Physics Wallah" loading="lazy" onerror="this.remove()"></div>
+<!-- REPLACE: Kushal Sky photo 2 -->
+<div class="ph">Kushal Sky photo 2<img src="assets/kushal-sky-2.jpg" alt="Kushal Sky" loading="lazy" onerror="this.remove()"></div>
+</div>
+<h3>Kushal Sky</h3><div class="role">Physics Teacher — Physics Wallah (PW)</div>
+<p style="margin-top:8px">Had the opportunity to work with Kushal Sky, a Physics teacher at Physics Wallah.</p>
+</article>
+</div></div></section>
+
+<!-- SERVICES -->
+<section id="services"><div class="wrap">
+<div class="head rv"><span class="eyebrow">What I Do</span><h2>My <span>Services</span></h2><p class="sub">20 video editing services tailored to your content and audience.</p></div>
+<div class="grid" id="svcGrid"></div>
+</div></section>
+
+<!-- SOFTWARE -->
+<section id="software"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Tools</span><h2>Software <span>I Use</span></h2></div>
+<div class="grid" id="swGrid"></div>
+</div></section>
+
+<!-- WORK -->
+<section id="work"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Portfolio</span><h2>Selected <span>Projects</span></h2><p class="sub">Click any thumbnail to play the video right here.</p></div>
+<div class="grid" id="vidGrid"></div>
+</div></section>
+
+<!-- WHY -->
+<section id="why"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Why Me</span><h2>Why Work <span>With Me?</span></h2></div>
+<div class="grid" id="whyGrid"></div>
+</div></section>
+
+<!-- PRICING -->
+<section id="pricing"><div class="wrap">
+<div class="head rv"><span class="eyebrow">Rates</span><h2>Pricing &amp; <span>Packages</span></h2><p class="sub">All prices in US Dollars ($).</p></div>
+<div class="grid" id="priceGrid"></div>
+<p class="note rv">All prices are starting rates. Final pricing may vary depending on video duration, editing complexity, animation requirements, revisions, and overall project scope. Custom packages are available upon request.</p>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact"><div class="wrap contact">
+<div class="rv">
+<span class="eyebrow">Contact</span><h2>Let's Work <span>Together</span></h2>
+<p class="sub">Tell me about your project and I'll get back to you.</p>
+<p style="margin-top:16px"><b>Tamojit Nath</b><br><a href="mailto:tamojitnath46@gmail.com" style="color:var(--g)">tamojitnath46@gmail.com</a></p>
+<div class="links">
+<a class="btn p" href="mailto:tamojitnath46@gmail.com">✉ Email Me</a>
+<a class="btn o" href="https://www.youtube.com/@SkyVax_01" target="_blank" rel="noopener">▶ YouTube Channel</a>
+<a class="btn o" id="wa" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+<p class="hint" style="margin-top:10px">WhatsApp number is a placeholder until added (see WHATSAPP_NUMBER in the script).</p>
+</div>
+<form class="card rv" id="form">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Project Type<select name="type"><option>Real Estate Video</option><option>Reels / Shorts</option><option>YouTube Video</option><option>Documentary</option><option>Commercial / Promo</option><option>Motion Graphics / VFX</option><option>Other</option></select></label>
+<label>Budget<select name="budget"><option>Under $100</option><option>$100 – $300</option><option>$300 – $800</option><option>$800+</option><option>Not sure yet</option></select></label>
+<label>Message<textarea name="msg" required></textarea></label>
+<button class="btn p" type="submit">Send Inquiry</button>
+<p class="hint">This opens your email app with the inquiry pre-filled (static site, no server). To receive form submissions directly, connect a service such as Formspree later.</p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Tamojit Nath · Professional Video Editor · <a href="https://www.youtube.com/@SkyVax_01" target="_blank" rel="noopener">YouTube</a> · <a href="mailto:tamojitnath46@gmail.com">Email</a></div></footer>
+
+<script>
+/* ===== EDIT ME ===== */
+const WHATSAPP_NUMBER = "PASTE_NUMBER_HERE"; // digits with country code, e.g. 919XXXXXXXXX
+const EMAIL = "tamojitnath46@gmail.com";
+
+// Projects: add or edit here. type "short" = vertical 9:16, "long" = 16:9
+const PROJECTS = [
+ {id:"4Wxa7B9TglU",title:"Real Estate Ad Reel Edit",cat:"Real Estate",type:"short"},
+ {id:"HdAFHGVRg_A",title:"Real Estate Video Edit",cat:"Real Estate",type:"short"},
+ {id:"0bdzApwcAT4",title:"Documentary Edit",cat:"Documentary",type:"short"},
+ {id:"2iloYQQ450g",title:"Basic Reel Edit",cat:"Reels",type:"short"},
+ {id:"QXPtt85dDSg",title:"Long Video Edit",cat:"YouTube Long-Form",type:"long"}
+];
+const SERVICES = [
+ ["🏠","Real Estate Video Editing","Polished property tours and ad reels that sell spaces."],
+ ["🎬","Cinematic Video Editing","Film-style pacing, mood and visual flow."],
+ ["📱","Social Media Video Editing","Scroll-stopping edits for every platform."],
+ ["📸","Instagram Reels Editing","Trend-aware, punchy reels with strong hooks."],
+ ["▶️","YouTube Video Editing","Clean, engaging edits that hold viewers."],
+ ["⚡","Short-Form Video Editing","Fast, impactful clips under 60 seconds."],
+ ["🎞️","Long-Form Video Editing","Well-structured edits for longer content."],
+ ["🎥","Documentary Video Editing","Narrative-driven editing for real stories."],
+ ["🎙️","Podcast Video Editing","Multi-cam cuts, captions and clips."],
+ ["✨","Motion Graphics","Animated graphics that elevate your visuals."],
+ ["🔤","Typography Animation","Kinetic text that emphasizes your message."],
+ ["📣","Promotional Video Editing","Edits designed to promote and convert."],
+ ["💼","Commercial Video Editing","Brand-focused commercial edits."],
+ ["🏢","Corporate Video Editing","Professional edits for business content."],
+ ["🎨","Color Grading","Consistent, refined color and tone."],
+ ["💥","Visual Effects (VFX)","Subtle effects that add polish."],
+ ["📖","Storytelling Video Editing","Structure and rhythm that shape the story."],
+ ["✈️","Travel Video Editing","Vivid destination edits with great flow."],
+ ["💍","Wedding Video Editing","Emotional edits that preserve the day."],
+ ["📲","YouTube Shorts Editing","Vertical edits tuned for Shorts."]
+];
+const SOFTWARE = [
+ ["Adobe Premiere Pro","adobepremierepro","9999FF"],
+ ["Adobe After Effects","adobeaftereffects","9999FF"],
+ ["DaVinci Resolve","davinciresolve","FFFFFF"],
+ ["CapCut","capcut","FFFFFF"]
+];
+const WHY = [
+ ["💡","Creative Storytelling","Edits that carry a clear narrative."],
+ ["🎬","Professional Video Editing","Clean, industry-standard output."],
+ ["🔀","Smooth Transitions","Seamless flow between shots."],
+ ["🔍","Attention to Detail","Every frame and cut is checked."],
+ ["🖼️","Engaging Visual Presentation","Visuals that hold attention."],
+ ["💬","Consistent Communication","Clear updates throughout the project."],
+ ["✅","Quality-Focused Workflow","A reliable process from start to delivery."],
+ ["📊","Understanding of Social Media Content","Formats and pacing built for each platform."]
+];
+const PRICES = [
+ {n:"Individual Video Editing",p:"$50",u:"per video",l:["Professional editing for one individual video","Based on the project's requirements"]},
+ {n:"Daily Package",p:"$80",u:"/day",s:1,l:["Up to 2 short-form videos per day","Professional editing","Suitable for creators who need regular content"]},
+ {n:"Weekly Package",p:"$300",u:"/week",s:1,l:["Up to 10 short-form videos per week","Consistent content production","Professional editing and presentation"]},
+ {n:"Monthly Package",p:"$800",u:"/month",s:1,f:1,l:["Up to 30 short-form videos per month","Regular content editing","Suitable for brands and creators"]},
+ {n:"Yearly Package",p:"$8,000",u:"/year",s:1,l:["Custom long-term collaboration","Consistent video editing support","Customized deliverables based on your requirements"]}
+];
+/* ===== END EDIT ZONE ===== */
+
+const $=id=>document.getElementById(id);
+$("yr").textContent=new Date().getFullYear();
+$("svcGrid").innerHTML=SERVICES.map(s=>`<article class="card rv"><div class="ic" aria-hidden="true">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join("");
+$("swGrid").innerHTML=SOFTWARE.map(s=>`<article class="card sw rv"><img src="https://cdn.simpleicons.org/${s[1]}/${s[2]}" alt="${s[0]} logo" width="56" height="56" loading="lazy"><h3>${s[0]}</h3></article>`).join("");
+$("whyGrid").innerHTML=WHY.map(s=>`<article class="card rv"><div class="ic" aria-hidden="true">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join("");
+$("vidGrid").innerHTML=PROJECTS.map((v,i)=>`<article class="card vid rv"><div class="frame ${v.type==="short"?"v":""}" data-id="${v.id}" role="button" tabindex="0" aria-label="Play ${v.title}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="${v.title} thumbnail" loading="lazy"><div class="play">▶</div></div><div class="vinfo"><span>Project 0${i+1} · ${v.cat}</span><h3>${v.title}</h3></div></article>`).join("");
+document.querySelectorAll(".frame").forEach(f=>{
+ const go=()=>{f.innerHTML=`<iframe src="https://www.youtube.com/embed/${f.dataset.id}?autoplay=1&rel=0" title="Video" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`};
+ f.addEventListener("click",go);f.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+});
+$("priceGrid").innerHTML=PRICES.map(p=>`<article class="card price rv ${p.f?"f":""}">${p.f?'<span class="badge">Popular</span>':""}<h3>${p.n}</h3><div class="amt">${p.s?'<small>Starting at</small> ':""}${p.p}<small> ${p.u}</small></div><ul>${p.l.map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn ${p.f?"p":"o"}" href="#contact" data-pkg="${p.n}">Get Started</a></article>`).join("");
+document.querySelectorAll("[data-pkg]").forEach(b=>b.addEventListener("click",()=>{const m=$("form").msg;if(!m.value)m.value="Hi Tamojit, I'm interested in the "+b.dataset.pkg+". "}));
+
+$("wa").href=/^\d+$/.test(WHATSAPP_NUMBER)?"https://wa.me/"+WHATSAPP_NUMBER:"#contact";
+$("wa").addEventListener("click",e=>{if(!/^\d+$/.test(WHATSAPP_NUMBER)){e.preventDefault();alert("WhatsApp number not added yet. Please use email.")}});
+
+$("form").addEventListener("submit",e=>{
+ e.preventDefault();const f=e.target;
+ const body=`Name: ${f.name.value}\nEmail: ${f.email.value}\nProject Type: ${f.type.value}\nBudget: ${f.budget.value}\n\nMessage:\n${f.msg.value}`;
+ location.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Project Inquiry: "+f.type.value)}&body=${encodeURIComponent(body)}`;
+});
+
+$("burger").addEventListener("click",()=>$("menu").classList.toggle("open"));
+$("menu").addEventListener("click",e=>{if(e.target.tagName==="A")$("menu").classList.remove("open")});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
