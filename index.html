@@ -300,7 +300,7 @@ const PRICES = [
 
 const $=id=>document.getElementById(id);
 $("yr").textContent=new Date().getFullYear();
-$("svcGrid").innerHTML=SERVICES.map((s,i)=>`<article class="card rv"><span class="num">${String(i+1).padStart(2,"0")}</span><div class="ic" aria-hidden="true">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join("");
+$("svcGrid").innerHTML=SERVICES.map((s,i)=>`<article class="card rv"><span class="num">${String(i+1).padStart(2,"0")}</span><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${ICONS[i]}"/></svg></div><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join("");
 $("swGrid").innerHTML=SOFTWARE.map(s=>`<article class="card sw rv"><img src="${s[1]}.png" alt="${s[0]} logo" width="56" height="56" loading="lazy"><h3>${s[0]}</h3></article>`).join("");
 $("whyGrid").innerHTML=WHY.map(s=>`<article class="card rv"><div class="ic" aria-hidden="true">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></article>`).join("");
 $("vidGrid").innerHTML=PROJECTS.map((v,i)=>`<article class="card vid rv"><div class="frame ${v.type==="short"?"v":""}" data-id="${v.id}" role="button" tabindex="0" aria-label="Play ${v.title}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="${v.title} thumbnail" loading="lazy"><div class="play">▶</div></div><div class="vinfo"><span>Project 0${i+1} · ${v.cat}</span><h3>${v.title}</h3></div></article>`).join("");
